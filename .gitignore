@@ -1,5 +1,6 @@
 # Python-generated files
 test0001/
+test_pdfs/
 __pycache__/
 *.py[oc]
 build/
